@@ -18,8 +18,6 @@ Arch + Hyprland, Neovim, zsh, Kitty. Dotfiles I keep breaking and fixing.
 
 ---
 
-### stack
-
 <p align="center">
   <img src="stikers/tech-stack.svg" width="100%" alt="stack" />
 </p>
