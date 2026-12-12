@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="320" viewBox="0 0 1320 320" font-family="JetBrains Mono, DejaVu Sans Mono, monospace">
+<defs>
+<linearGradient id="ts" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3178c6" stop-opacity="1"/><stop offset="100%" stop-color="#3178c6" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="node" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#339933" stop-opacity="1"/><stop offset="100%" stop-color="#339933" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="nest" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e0234e" stop-opacity="1"/><stop offset="100%" stop-color="#e0234e" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="prisma" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5a67d8" stop-opacity="1"/><stop offset="100%" stop-color="#5a67d8" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4169e1" stop-opacity="1"/><stop offset="100%" stop-color="#4169e1" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="lua" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2c2d72" stop-opacity="1"/><stop offset="100%" stop-color="#2c2d72" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="cpp" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00599c" stop-opacity="1"/><stop offset="100%" stop-color="#00599c" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="vue" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#41b883" stop-opacity="1"/><stop offset="100%" stop-color="#41b883" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="docker" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2496ed" stop-opacity="1"/><stop offset="100%" stop-color="#2496ed" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="arch" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1793d1" stop-opacity="1"/><stop offset="100%" stop-color="#1793d1" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="bash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4eaa25" stop-opacity="1"/><stop offset="100%" stop-color="#4eaa25" stop-opacity="0.35"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="1318" height="318" rx="16" fill="#00141a" stroke="#073541" stroke-width="2"/>
+<path d="M22 46 V22 H46" fill="none" stroke="#35c5b9" stroke-width="2.5"/>
+<path d="M1298 46 V22 H1274" fill="none" stroke="#35c5b9" stroke-width="2.5"/>
+<path d="M22 274 V298 H46" fill="none" stroke="#35c5b9" stroke-width="2.5"/>
+<path d="M1298 274 V298 H1274" fill="none" stroke="#35c5b9" stroke-width="2.5"/>
+<text x="660.0" y="34" font-size="13" fill="#35c5b9" text-anchor="middle" letter-spacing="6">// TECH STACK //</text>
+<line x1="40" y1="52" x2="1280" y2="52" stroke="#073541" stroke-width="1"/>
+<rect x="32.0" y="96" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="32.0" y="96" width="5" height="88" rx="2.5" fill="url(#ts)"/>
+<text x="54.0" y="132" font-size="15" fill="#d5e3e5">TypeScript</text>
+<text x="54.0" y="154" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">Language · strict</text>
+<rect x="54.0" y="166" width="24" height="3" rx="1.5" fill="#3178c6" opacity="0.9"/>
+<rect x="244.0" y="96" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="244.0" y="96" width="5" height="88" rx="2.5" fill="url(#node)"/>
+<text x="266.0" y="132" font-size="15" fill="#d5e3e5">Node.js</text>
+<text x="266.0" y="154" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">Runtime</text>
+<rect x="266.0" y="166" width="24" height="3" rx="1.5" fill="#339933" opacity="0.9"/>
+<rect x="456.0" y="96" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="456.0" y="96" width="5" height="88" rx="2.5" fill="url(#nest)"/>
+<text x="478.0" y="132" font-size="15" fill="#d5e3e5">NestJS</text>
+<text x="478.0" y="154" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">Framework · API</text>
+<rect x="478.0" y="166" width="24" height="3" rx="1.5" fill="#e0234e" opacity="0.9"/>
+<rect x="668.0" y="96" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="668.0" y="96" width="5" height="88" rx="2.5" fill="url(#prisma)"/>
+<text x="690.0" y="132" font-size="15" fill="#d5e3e5">Prisma</text>
+<text x="690.0" y="154" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">ORM · SQL</text>
+<rect x="690.0" y="166" width="24" height="3" rx="1.5" fill="#5a67d8" opacity="0.9"/>
+<rect x="880.0" y="96" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="880.0" y="96" width="5" height="88" rx="2.5" fill="url(#pg)"/>
+<text x="902.0" y="132" font-size="15" fill="#d5e3e5">PostgreSQL</text>
+<text x="902.0" y="154" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">Database</text>
+<rect x="902.0" y="166" width="24" height="3" rx="1.5" fill="#4169e1" opacity="0.9"/>
+<rect x="1092.0" y="96" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="1092.0" y="96" width="5" height="88" rx="2.5" fill="url(#lua)"/>
+<text x="1114.0" y="132" font-size="15" fill="#d5e3e5">Lua</text>
+<text x="1114.0" y="154" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">Language · configs</text>
+<rect x="1114.0" y="166" width="24" height="3" rx="1.5" fill="#2c2d72" opacity="0.9"/>
+<rect x="138.0" y="204" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="138.0" y="204" width="5" height="88" rx="2.5" fill="url(#cpp)"/>
+<text x="160.0" y="240" font-size="15" fill="#d5e3e5">C++</text>
+<text x="160.0" y="262" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">Study language</text>
+<rect x="160.0" y="274" width="24" height="3" rx="1.5" fill="#00599c" opacity="0.9"/>
+<rect x="350.0" y="204" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="350.0" y="204" width="5" height="88" rx="2.5" fill="url(#vue)"/>
+<text x="372.0" y="240" font-size="15" fill="#d5e3e5">Vue</text>
+<text x="372.0" y="262" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">Frontend</text>
+<rect x="372.0" y="274" width="24" height="3" rx="1.5" fill="#41b883" opacity="0.9"/>
+<rect x="562.0" y="204" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="562.0" y="204" width="5" height="88" rx="2.5" fill="url(#docker)"/>
+<text x="584.0" y="240" font-size="15" fill="#d5e3e5">Docker</text>
+<text x="584.0" y="262" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">Containers</text>
+<rect x="584.0" y="274" width="24" height="3" rx="1.5" fill="#2496ed" opacity="0.9"/>
+<rect x="774.0" y="204" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="774.0" y="204" width="5" height="88" rx="2.5" fill="url(#arch)"/>
+<text x="796.0" y="240" font-size="15" fill="#d5e3e5">Arch Linux</text>
+<text x="796.0" y="262" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">OS · daily driver</text>
+<rect x="796.0" y="274" width="24" height="3" rx="1.5" fill="#1793d1" opacity="0.9"/>
+<rect x="986.0" y="204" width="196" height="88" rx="10" fill="#041e28" stroke="#073541" stroke-width="1"/>
+<rect x="986.0" y="204" width="5" height="88" rx="2.5" fill="url(#bash)"/>
+<text x="1008.0" y="240" font-size="15" fill="#d5e3e5">Bash</text>
+<text x="1008.0" y="262" font-size="10.5" fill="#6f8f97" letter-spacing="0.4">Scripting · shell</text>
+<rect x="1008.0" y="274" width="24" height="3" rx="1.5" fill="#4eaa25" opacity="0.9"/>
+</svg>
