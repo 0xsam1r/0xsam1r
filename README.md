@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/0xsam1r/0xsam1r/main/stikers/giphy2.webp" width="360" alt="sticker" />
+<img src="stikers/loading.svg" width="360" alt="sticker" />
 
 </div>
 
 <p align="center">
-  <img src="assets/hero-terminal.svg" width="100%" alt="samir@arch" />
+  <img src="stikers/hero-terminal.svg" width="100%" alt="samir@arch" />
 </p>
 
 ---
