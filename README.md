@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="stikers/loading.svg" width="360" alt="sticker" />
+<img src="stikers/loading.webp" width="360" alt="sticker" />
 
 </div>
 
