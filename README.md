@@ -1,16 +1,6 @@
-<div align="center">
+<img align="right" width="250" src="stikers/loading.webp" alt="sticker" />
 
-<img src="stikers/loading.webp" width="360" alt="sticker" />
-
-</div>
-
-<p align="center">
-  <img src="stikers/hero-terminal.svg" width="100%" alt="samir@arch" />
-</p>
-
----
-
-### about
+### hey, i'm samir
 
 CS student at **Ain Shams University**, Cairo. Backend mostly, sometimes the layer between software and hardware.
 
@@ -18,12 +8,20 @@ Day job in security systems (CCTV, access control, ANPR). Learning web security 
 
 Arch + Hyprland, Neovim, zsh, Kitty. Dotfiles I keep breaking and fixing.
 
+<br clear="all" />
+
+---
+
+<p align="center">
+  <img src="stikers/hero-terminal.svg" width="100%" alt="samir@arch" />
+</p>
+
 ---
 
 ### stack
 
 <p align="center">
-  <img src="assets/tech-stack.svg" width="100%" alt="stack" />
+  <img src="stikers/tech-stack.svg" width="100%" alt="stack" />
 </p>
 
 ---
