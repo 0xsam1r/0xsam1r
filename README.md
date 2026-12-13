@@ -4,17 +4,10 @@
 
 ---
 
-<img align="right" width="250" src="stikers/loading.webp" alt="sticker" />
-
-### hey, i'm samir
-
-Backend mostly, sometimes the layer between software and hardware.
-
-Day job in security systems (CCTV, access control, ANPR). Night Bulding Relay-able Systems That Stand.
-
-Arch + Hyprland, Neovim, zsh, Kitty. Dotfiles I keep breaking and fixing.
-
-<br clear="all" />
+<picture>
+  <source media="(max-width: 640px)" srcset="stikers/intro-mobile.webp">
+  <img src="stikers/intro.webp" width="100%" alt="hey, i'm samir" />
+</picture>
 
 ---
 
