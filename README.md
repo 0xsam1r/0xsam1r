@@ -17,8 +17,6 @@
 
 ---
 
-### stats
-
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=0xsam1r&show_icons=true&hide_rank=true&bg_color=04080c&title_color=35c5b9&text_color=d5e3e5&icon_color=35c5b9&border_color=0e3a45&border_radius=10&card_width=495" alt="stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=0xsam1r&background=04080C&border=0E3A45&stroke=0E3A45&ring=35C5B9&fire=FF4D6D&currStreakNum=D5E3E5&sideNums=D5E3E5&currStreakLabel=35C5B9&sideLabels=7D9AA2&dates=7D9AA2&border_radius=10" alt="streak" />
@@ -33,8 +31,8 @@
 <details>
   <summary><i>le footer</i></summary>
 
-  *GitHub* > well <br/>
-  *Where* > Cairo, usually awake at 3am <br/>
-  *Contact* > open an issue somewhere, I'll see it <br/>
+_GitHub_ > well <br/>
+_Where_ > Cairo, usually awake at 3am <br/>
+_Contact_ > open an issue somewhere, I'll see it <br/>
 
 </details>
